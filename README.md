@@ -20,5 +20,5 @@ SimpleIn is a streamlined marketplace project designed to facilitate digital tra
 - `script.js` : Core application logic and interaction handling.
 
 ---
-**Author:** Kaila Neva Sidni  
+**Author:** Kaila Neva Sidni & Team
 **Project Status:** Academic Assignment - Completed
